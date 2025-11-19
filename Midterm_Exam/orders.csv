@@ -1,0 +1,11 @@
+order,location,payment_method,delivery_date
+101,Manila,Cash,2.0
+102,Bacolod,Credit Card,1.0
+103,Cebu,GCash,3.0
+104,Iloilo,Cash,2.5
+105,Bacolod,GCash,1.5
+106,Cebu,Cash,3.5
+107,Manila,Credit Card,2.2
+108,Iloilo,GCash,2.8
+109,Cebu,Credit Card,3.1
+110,Bacolod,Cash,1.3
